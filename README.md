@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/konduruyuvashree/konduruyuvashree/main/assets/yuvashree-coder.webp" width="100%" alt="Yuvashree K.A. — creative coder" />
+<img src="https://github.com/konduruyuvashree/konduruyuvashree/raw/refs/heads/main/assets/yuvashree-coder.webp" width="100%" alt="Yuvashree K.A. — creative coder" />
 
 <br/>
 
@@ -57,29 +57,13 @@ Hey! I'm **Yuvashree K.A.**, a CSE student specialising in AI & ML. I enjoy expl
 
 <div align="center">
 
-## 03 — FEATURED PROJECT
-
-# PACKSIGHT
-
-### SEE. VERIFY. COMPLY.
-
-A hackathon project concept focused on making product and packaging information easier to inspect and verify.
-
-**Internal Smart India Hackathon 2026 · Amity University Bengaluru**
-
-</div>
-
----
-
-<div align="center">
-
-## 04 — BEYOND THE KEYBOARD
+## 03 — BEYOND THE KEYBOARD
 
 | DANCE | ATHLETICS | EXPLORATION |
 |:---:|:---:|:---:|
 | Creative expression | Energy & discipline | New perspectives |
 
-## 05 — GITHUB ACTIVITY
+## 04 — GITHUB ACTIVITY
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=konduruyuvashree&show_icons=true&hide_border=true&bg_color=071D1D&title_color=42E6D0&text_color=E2F4EF&icon_color=FF705D" alt="GitHub statistics" />
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=konduruyuvashree&layout=compact&hide_border=true&bg_color=071D1D&title_color=42E6D0&text_color=E2F4EF" alt="Most used languages" />
@@ -92,7 +76,7 @@ A hackathon project concept focused on making product and packaging information 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF705D&center=true&vCenter=true&width=650&lines=Thanks+for+stopping+by!;Keep+curious.+Keep+creating." alt="Closing message" />
 
-### MADE OF CURIOSITY, COFFEE & CODE.
+### MADE OF CURIOSITY, CREATIVITY & CODE.
 
 **YUVASHREE K.A.** · [GitHub](https://github.com/konduruyuvashree)
 
