@@ -1,103 +1,99 @@
-<!-- YUVASHREE.exe | Profile README -->
+<!-- YUVASHREE K.A. | PROFILE -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:10152F,45:243B70,100:9B8CFF&text=YUVASHREE.exe&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Curiosity%20is%20my%20creative%20engine.&descAlignY=60&descSize=16" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=AFC5FF&center=true&vCenter=true&width=720&lines=AI+%26+ML+Undergraduate;Building+ideas+into+experiences;Learning+%E2%80%A2+Experimenting+%E2%80%A2+Creating;A+little+logic%2C+a+lot+of+imagination" alt="Animated introduction" />
+<img src="https://raw.githubusercontent.com/konduruyuvashree/konduruyuvashree/main/assets/yuvashree-coder.webp" width="100%" alt="Yuvashree K.A. — creative coder" />
 
 <br/>
 
-**B.Tech CSE (AI & ML) · Amity University Bengaluru**
+# YUVASHREE K.A.
 
-[![GitHub](https://img.shields.io/badge/GitHub-konduruyuvashree-171b32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/konduruyuvashree)
-[![Focus](https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-8B7BFF?style=for-the-badge)](https://github.com/konduruyuvashree)
+### <code> DREAM · CODE · CREATE </code>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=37E6D0&center=true&vCenter=true&width=760&lines=AI+%26+ML+Undergraduate;Curious+mind.+Creative+thinking.;Learning+by+building+and+exploring.;Welcome+to+my+corner+of+the+internet." alt="Animated introduction" />
+
+**B.Tech Computer Science Engineering · Artificial Intelligence & Machine Learning**  
+Amity University Bengaluru
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-102D2C?style=for-the-badge&logo=github&logoColor=64F0D8)](https://github.com/konduruyuvashree)
+[![Projects](https://img.shields.io/badge/Projects-See_what_I_build-9D392F?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/konduruyuvashree?tab=repositories)
 
 </div>
 
 ---
 
-## ✦ The person behind the commits
-
-Hey, I'm **Yuvashree** — a CSE student specialising in Artificial Intelligence and Machine Learning.
-
-I'm drawn to the space where technology meets imagination. I enjoy exploring unfamiliar ideas, learning by building, collaborating with people, and finding creative ways to solve problems.
-
-- 🤖 Exploring **Artificial Intelligence, Machine Learning & software development**
-- 🚀 Hackathon participant who enjoys turning real-world problems into ideas
-- 🧩 Interested in experimentation, product thinking and problem-solving
-- 💃 Outside tech: dance, athletics and discovering new places
-
-> *Curious by default. A work in progress by choice.*
-
-## ✧ Currently building my toolkit
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode&theme=dark" alt="Technology icons" />
-
-<br/><br/>
-
-![AI](https://img.shields.io/badge/Artificial_Intelligence-243B70?style=flat-square&logo=probot&logoColor=white)
-![ML](https://img.shields.io/badge/Machine_Learning-8B7BFF?style=flat-square&logo=googlecolab&logoColor=white)
-![Learning](https://img.shields.io/badge/Always_Learning-E6A6E8?style=flat-square&logo= bookstack&logoColor=222)
+## 01 — THE HUMAN BEHIND THE SCREEN
 
 </div>
 
-I’m continuously strengthening my foundations and exploring tools through hands-on projects. This stack will grow as I do.
+Hey! I'm **Yuvashree K.A.**, a CSE student specialising in AI & ML. I enjoy exploring unfamiliar ideas, experimenting with technology, and learning by making things.
 
-## ✦ Projects & experiences
+- **Curiosity:** I love discovering new things and asking how they work.
+- **Technology:** Exploring AI, machine learning and software development.
+- **Teamwork:** Hackathons and collaborative problem-solving.
+- **Life outside code:** Dance, athletics and exploring new places.
 
-### PackSight — *See. Verify. Comply.*
+> *A curious mind, a creative soul, and always something new to learn.*
 
-A hackathon project concept focused on helping people inspect and verify product/packaging information. Built around the idea that important details should be easier to understand and trust.
+---
 
-- 🚀 Participated in **Internal Smart India Hackathon 2026**
-- 🏫 Amity University Bengaluru
-- 🤝 Interested in collaborative projects and practical problem-solving
+<div align="center">
 
-## ✧ A little beyond the screen
+## 02 — MY TOOLKIT
 
-| 💃 Dance | 🏃‍♀️ Athletics | 🌍 Exploration |
+<img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode&theme=dark" alt="Python, HTML, CSS, Git, GitHub and VS Code" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-087F78?style=flat-square" />
+<img src="https://img.shields.io/badge/MACHINE_LEARNING-BC493D?style=flat-square" />
+<img src="https://img.shields.io/badge/ALWAYS_LEARNING-174D52?style=flat-square" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 03 — FEATURED PROJECT
+
+# PACKSIGHT
+
+### SEE. VERIFY. COMPLY.
+
+A hackathon project concept focused on making product and packaging information easier to inspect and verify.
+
+**Internal Smart India Hackathon 2026 · Amity University Bengaluru**
+
+</div>
+
+---
+
+<div align="center">
+
+## 04 — BEYOND THE KEYBOARD
+
+| DANCE | ATHLETICS | EXPLORATION |
 |:---:|:---:|:---:|
 | Creative expression | Energy & discipline | New perspectives |
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/konduruyuvashree/konduruyuvashree/main/assets/female-coder.svg" width="88%" alt="Animated illustration of a woman coding in a neon workspace" />
-</div>
+## 05 — GITHUB ACTIVITY
 
-## ✦ GitHub, in progress
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=konduruyuvashree&show_icons=true&hide_border=true&bg_color=10152F&title_color=AFC5FF&text_color=E8E9FF&icon_color=E6A6E8&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=konduruyuvashree&layout=compact&hide_border=true&bg_color=10152F&title_color=AFC5FF&text_color=E8E9FF" alt="Most used languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=konduruyuvashree&hide_border=true&background=10152F&ring=9B8CFF&fire=E6A6E8&currStreakLabel=AFC5FF&sideLabels=E8E9FF&dates=9AA6C8" alt="GitHub contribution streak" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=konduruyuvashree&show_icons=true&hide_border=true&bg_color=071D1D&title_color=42E6D0&text_color=E2F4EF&icon_color=FF705D" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=konduruyuvashree&layout=compact&hide_border=true&bg_color=071D1D&title_color=42E6D0&text_color=E2F4EF" alt="Most used languages" />
 
 </div>
 
-## ✧ What’s next?
-
-- Build and document more AI/ML projects
-- Learn by contributing and collaborating
-- Take part in hackathons and innovation challenges
-- Grow from experimenting with ideas to shipping useful solutions
-
-## ✦ Let's connect
-
-If you're building something interesting, exploring AI/ML, or simply enjoy exchanging ideas, let's connect.
+---
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Explore_my_work-181717?style=for-the-badge&logo=github)](https://github.com/konduruyuvashree)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF705D&center=true&vCenter=true&width=650&lines=Thanks+for+stopping+by!;Keep+curious.+Keep+creating." alt="Closing message" />
 
-<br/>
+### MADE OF CURIOSITY, COFFEE & CODE.
 
-**“Stay curious. Make things. Keep becoming.”**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:9B8CFF,55:243B70,100:10152F" width="100%" />
+**YUVASHREE K.A.** · [GitHub](https://github.com/konduruyuvashree)
 
 </div>
