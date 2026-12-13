@@ -2,15 +2,15 @@
 
 <div align="center">
 
-<img src="https://github.com/konduruyuvashree/konduruyuvashree/raw/refs/heads/main/assets/yuvashree-coder.webp" width="100%" alt="Yuvashree K.A. — creative coder" />
 
-<br/>
 
 # YUVASHREE K.A.
 
 ### <code> DREAM · CODE · CREATE </code>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=37E6D0&center=true&vCenter=true&width=760&lines=AI+%26+ML+Undergraduate;Curious+mind.+Creative+thinking.;Learning+by+building+and+exploring.;Welcome+to+my+corner+of+the+internet." alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=650&color=37E6D0&center=true&vCenter=true&width=820&height=55&lines=Curiosity+in+motion...;Ideas+turning+into+code.;Exploring+AI+%26+Machine+Learning.;Learning.+Building.+Leveling+up.;A+little+creativity+in+every+line." alt="Animated words: curiosity, ideas, AI and learning" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2300&pause=700&color=FF705D&center=true&vCenter=true&width=700&height=30&lines=not+just+writing+code+—+creating+possibilities;one+idea+at+a+time." alt="Animated creative tagline" />
 
 **B.Tech Computer Science Engineering · Artificial Intelligence & Machine Learning**  
 Amity University Bengaluru
