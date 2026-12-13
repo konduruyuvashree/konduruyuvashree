@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/konduruyuvashree/konduruyuvashree/main/assets/women-ai-art-colorful-illustration-headphones-sleeping-cats.jpg" width="100%" alt="Yuvashree's teal and red cyberpunk coding artwork with a girl wearing headphones beside a sleeping cat" />
+<img src="https://raw.githubusercontent.com/konduruyuvashree/konduruyuvashree/main/assets/yuvashree-floating-code-particles.gif" width="100%" alt="Teal and red cyberpunk coding artwork with softly floating code particles" />
 
 # YUVASHREE K.A.
 
@@ -10,7 +10,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=650&color=37E6D0&center=true&vCenter=true&width=820&height=55&lines=Curiosity+in+motion...;Ideas+turning+into+code.;Exploring+AI+%26+Machine+Learning.;Learning.+Building.+Leveling+up.;A+little+creativity+in+every+line." alt="Animated words: curiosity, ideas, AI and learning" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2300&pause=700&color=FF705D&center=true&vCenter=true&width=700&height=30&lines=not+just+writing+code+—+creating+possibilities;one+idea+at+a+time." alt="Animated creative tagline" />
 
 **B.Tech Computer Science Engineering · Artificial Intelligence & Machine Learning**  
 Amity University Bengaluru
