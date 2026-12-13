@@ -2,7 +2,7 @@
 
 <div align="center">
 
-
+<img src="https://raw.githubusercontent.com/konduruyuvashree/konduruyuvashree/main/assets/women-ai-art-colorful-illustration-headphones-sleeping-cats.jpg" width="100%" alt="Yuvashree's teal and red cyberpunk coding artwork with a girl wearing headphones beside a sleeping cat" />
 
 # YUVASHREE K.A.
 
